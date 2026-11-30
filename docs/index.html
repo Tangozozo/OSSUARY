@@ -70,6 +70,8 @@ footer{border-top:1px solid var(--line);padding:2rem clamp(1rem,4vw,3rem);color:
 .plate.has-img{background:#f1efea;padding:0}
 .plate.has-img::after{display:none}
 .plate img{width:100%;height:100%;object-fit:cover;display:block}
+
+.plate.has-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 </style>
 </head>
 <body>
@@ -105,7 +107,7 @@ function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 let items=load(KEY,null)||SEED.slice(),cart=load(CK,[]),f={cat:"Tout",season:"Toutes",sort:"recent"},size=null,admin=false;
 const find=id=>items.find(p=>p.id===id);
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2200)}
-function plate(p){const s=IMG[p.id];return s?`<div class="plate has-img"><img src="${s}" alt="${esc(p.name)}"></div>`:`<div class="plate"><i>${esc(p.season)}</i><b>${esc(p.season)}</b></div>`}
+function plate(p){const s=IMG[p.id];return s?`<div class="plate has-img"><img src="data:image/jpeg;base64,${s}" alt="${esc(p.name)}"></div>`:`<div class="plate"><i>${esc(p.season)}</i><b>${esc(p.season)}</b></div>`}
 function route(){
   const h=location.hash.slice(1)||"archive";
   $("#n").textContent=cart.reduce((a,c)=>a+c.qty,0);
