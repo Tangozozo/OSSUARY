@@ -1,5 +1,12 @@
 # OSSUARY — boutique d'archive (projet PHP / SQL)
 
+Démo en ligne : https://tangozozo.github.io/OSSUARY/
+
+![Catalogue](docs/screenshots/catalogue.png)
+![Fiche pièce](docs/screenshots/piece.png)
+![Administration](docs/screenshots/admin.png)
+
+
 Site e-commerce fictif (marque de vêtements d'archive, esthétique sombre) : catalogue, filtres, panier, commande avec gestion du stock, espace d'administration.
 Projet de portfolio BUT Informatique 1re année. Aucune commande n'est réelle.
 
