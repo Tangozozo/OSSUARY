@@ -9,7 +9,7 @@
 [![SQLite](https://img.shields.io/badge/Database-SQLite_PDO-003B57?style=flat-square&logo=sqlite&logoColor=white)](#database-schema--checkout-flow)
 [![Zero Frameworks](https://img.shields.io/badge/Dependencies-0-10b981?style=flat-square)](#architecture)
 
-[Static Demo](https://tangozozo.github.io/OSSUARY/) · [Screenshots](#screenshots) · [Features](#key-features) · [Security](#security-controls) · [Quick Start](#quick-start)
+**🇬🇧 English** · [🇫🇷 Français](README.fr.md) · [Static Demo](https://tangozozo.github.io/OSSUARY/) · [Screenshots](#screenshots) · [Features](#key-features) · [Security](#security-controls) · [Quick Start](#quick-start)
 
 <br />
 
